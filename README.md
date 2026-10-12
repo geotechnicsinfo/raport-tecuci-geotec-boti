@@ -86,5 +86,5 @@ Zile noi de meteo: Open-Meteo archive, `latitude=45.96&longitude=27.33`, acelea�
 python -m http.server 8000     # apoi http://localhost:8000
 ```
 
-Publicare: repo GitHub `geotechnicsinfo/raport-investigatii-tecuci`, Settings → Pages → Source: *GitHub Actions*;
+Publicare: repo GitHub `geotechnicsinfo/raport-tecuci-geotec-boti` → https://geotechnicsinfo.github.io/raport-tecuci-geotec-boti/, Settings → Pages → Source: *GitHub Actions*;
 workflow-ul `.github/workflows/pages.yml` publică la fiecare push pe `main`.
